@@ -2,6 +2,8 @@
 
 # 🏢 Operations & Concierge RAG Assistant (Week 1 AI Sprint)
 
+### 🔗 [Try the Live Web App Here](https://week1-concierge-rag-bot.streamlit.app/)
+
 ### 🎯 What It Does
 A Python-based Retrieval-Augmented Generation (RAG) assistant that answers residential building and emergency questions strictly from official Standard Operating Procedures (SOPs)—eliminating AI hallucinations.
 
